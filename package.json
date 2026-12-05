@@ -1,0 +1,21 @@
+{
+  "name": "demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "test": "node --test",
+  "build": "mkdir -p build && cp -r src/* build/"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Deepak272000/demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Deepak272000/demo/issues"
+  },
+  "homepage": "https://github.com/Deepak272000/demo#readme"
+}
